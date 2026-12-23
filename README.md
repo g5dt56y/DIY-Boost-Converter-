@@ -1,3 +1,4 @@
+<img width="858" height="406" alt="Screenshot 2026-09-27 155816" src="https://github.com/user-attachments/assets/36250ae6-0865-48d4-8cf3-a97242b885c5" />
 ![Uploading Screenshot 2026-09-27 155816.png…]()
 # DIY Boost Converter
 
