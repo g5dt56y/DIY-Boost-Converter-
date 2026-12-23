@@ -1,3 +1,4 @@
+![Uploading Screenshot 2026-09-27 155816.png…]()
 # DIY Boost Converter
 
 This is a custom 2-layer Boost Converter PCB designed from scratch in KiCad. 
